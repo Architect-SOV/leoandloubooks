@@ -146,13 +146,26 @@
       </div>
     </div>
 
+    <div class="store-box" style="margin-bottom: 1.5rem; border-color: #0d9488; box-shadow: 5px 5px 0 #0d9488;">
+      <h2>Parents &amp; Grade 2&ndash;4 Teachers: Help Test Book 1!</h2>
+      <p>Read free right now in <strong>Kindle+</strong> (Kindle Unlimited), join our 24-hour Free Kindle Day alert list, or apply for a classroom review copy &mdash; and share your kid&rsquo;s honest reaction:</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="../squad/">Join the Parent &amp; Teacher Early Reader Club &rarr;</a>
+      </div>
+    </div>
+
     <div class="store-box">
       <h2>Grab Book 1 in Your Country&rsquo;s Amazon Store</h2>
-      <p>Full-color 148-page illustrated mystery chapter book for Ages 7&ndash;10 (Grades 2&ndash;4) — also free to read in Kindle Unlimited!</p>
+      <p>Full-color 148-page illustrated mystery chapter book for Ages 7&ndash;10 (Grades 2&ndash;4) — also free to read in Kindle+ (Kindle Unlimited)!</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://www.amazon.ca/dp/B0HTKKKLXM">Amazon.ca (Canada &mdash; Kindle &amp; Paperback)</a>
-        <a class="btn btn-secondary" style="border:2px solid #14213d" href="https://www.amazon.com/dp/B0HVBLYWS4">Amazon.com (US &mdash; Paperback &amp; Kindle)</a>
+        <a class="btn btn-primary" href="https://www.amazon.ca/dp/B0HVBLYWS4?maas=maas_adg_664B95A4CF4381B56F601F52B1CBF5F8_afap_abs&ref_=aa_maas&tag=maas">Amazon.ca (Canada &mdash; Paperback &amp; Kindle+)</a>
+        <a class="btn btn-secondary" style="border:2px solid #14213d" href="https://www.amazon.com/dp/B0HVBLYWS4?maas=maas_adg_563A1A1D1CAADAAB579A97BE23B9A9BA_afap_abs&ref_=aa_maas&tag=maas">Amazon.com (US &mdash; Paperback &amp; Kindle+)</a>
       </div>
+      <p style="margin-top:1.1rem; font-size:0.93rem; color:#334155;">
+        Already read it with your kid? Honest parent &amp; teacher reviews mean the world to an indie book:
+        <a href="https://www.amazon.com/review/create-review?asin=B0HVBLYWS4" style="color:#0f766e; font-weight:700;">Review on Amazon.com</a> &bull;
+        <a href="https://www.amazon.ca/review/create-review?asin=B0HVBLYWS4" style="color:#0f766e; font-weight:700;">Review on Amazon.ca</a>
+      </p>
     </div>
   </main>
 
@@ -167,7 +180,9 @@
       var isCA = lang.toLowerCase().indexOf("-ca") !== -1 || /Vancouver|Dawson_Creek|Edmonton|Regina|Winnipeg|Toronto|Halifax|St_Johns/i.test(tz);
       var btn = document.getElementById("smartAmazonBtn");
       if (btn) {
-        btn.href = isCA ? "https://www.amazon.ca/dp/B0HTKKKLXM" : "https://www.amazon.com/dp/B0HVBLYWS4";
+        btn.href = isCA
+          ? "https://www.amazon.ca/dp/B0HVBLYWS4?maas=maas_adg_664B95A4CF4381B56F601F52B1CBF5F8_afap_abs&ref_=aa_maas&tag=maas"
+          : "https://www.amazon.com/dp/B0HVBLYWS4?maas=maas_adg_563A1A1D1CAADAAB579A97BE23B9A9BA_afap_abs&ref_=aa_maas&tag=maas";
         btn.textContent = isCA ? "📖 View Book 1 on Amazon.ca" : "📖 View Book 1 on Amazon.com";
       }
     })();

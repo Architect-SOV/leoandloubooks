@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Opening Leo &amp; Lou vs. Dr. Spoof on Amazon...</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #14213d;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+    }
+    .box {
+      background: #fff;
+      color: #14213d;
+      border-radius: 18px;
+      padding: 2rem 1.75rem;
+      max-width: 460px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+    }
+    h1 { font-size: 1.35rem; margin: 0 0 0.5rem; }
+    p { margin: 0 0 1.25rem; color: #334155; font-size: 0.98rem; }
+    .btns { display: flex; flex-direction: column; gap: 0.75rem; }
+    a.btn {
+      display: block;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 0.9rem 1.2rem;
+      border-radius: 12px;
+      font-size: 1rem;
+    }
+    .us { background: #fbbf24; color: #14213d; }
+    .ca { background: #0d9488; color: #ffffff; }
+    .sub { margin-top: 1rem; font-size: 0.88rem; }
+    .sub a { color: #0f766e; font-weight: 700; }
+  </style>
+  <script>
+    (function () {
+      var US_TIKTOK_ATTR = "https://www.amazon.com/dp/B0HVBLYWS4?maas=maas_adg_C38D058F4900660F4B2F34E5687220BD_afap_abs&ref_=aa_maas&tag=maas";
+      var CA_TIKTOK_ATTR = "https://www.amazon.ca/dp/B0HVBLYWS4?maas=maas_adg_036E95F1AA839C801C617C6AB23E93E4_afap_abs&ref_=aa_maas&tag=maas";
+      var params = new URLSearchParams(window.location.search);
+      var force = (params.get("store") || "").toLowerCase();
+      var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || "");
+      var lang = (navigator.language || "");
+      var isCA = force === "ca" || (force !== "us" && (
+        lang.toLowerCase().indexOf("-ca") !== -1 ||
+        /Vancouver|Dawson_Creek|Fort_Nelson|Whitehorse|Yellowknife|Edmonton|Regina|Winnipeg|Toronto|Nipigon|Thunder_Bay|Iqaluit|Montreal|Halifax|Glace_Bay|Moncton|Goose_Bay|St_Johns/i.test(tz)
+      ));
+      if (params.get("stay") !== "1") {
+        window.location.replace(isCA ? CA_TIKTOK_ATTR : US_TIKTOK_ATTR);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div class="box">
+    <h1>Leo &amp; Lou vs. Dr. Spoof: Operation Fake Fair!</h1>
+    <p>Taking you to your local Amazon store (Paperback &amp; Kindle+)...</p>
+    <div class="btns">
+      <a class="btn us" href="https://www.amazon.com/dp/B0HVBLYWS4?maas=maas_adg_C38D058F4900660F4B2F34E5687220BD_afap_abs&ref_=aa_maas&tag=maas">
+        &#127482;&#127480; Open on Amazon.com (United States)
+      </a>
+      <a class="btn ca" href="https://www.amazon.ca/dp/B0HVBLYWS4?maas=maas_adg_036E95F1AA839C801C617C6AB23E93E4_afap_abs&ref_=aa_maas&tag=maas">
+        &#127464;&#127462; Open on Amazon.ca (Canada)
+      </a>
+    </div>
+    <div class="sub">
+      <a href="../squad/">Parents &amp; Grade 2&ndash;4 Teachers: Join the Early Reader Club &rarr;</a><br/>
+      <a href="../kit/">Grab the Free 4-Page Printable Kit &rarr;</a>
+    </div>
+  </div>
+</body>
+</html>
